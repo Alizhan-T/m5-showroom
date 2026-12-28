@@ -41,9 +41,9 @@ test("tierFromHints keeps weak devices and slow links on the light intro", () =>
 });
 
 test("introSourceForTier maps tiers to files", () => {
-  const media = { src: "/videos/m5-mobile.mp4", webm: "/videos/m5-mobile.webm" };
+  const media = { src: "./videos/m5-mobile.mp4", webm: "./videos/m5-mobile.webm" };
   assert.deepEqual(introSourceForTier("lite", media), {
-    url: "/videos/m5-mobile-lite.mp4",
+    url: "./videos/m5-mobile-lite.mp4",
     type: "video/mp4",
   });
   assert.deepEqual(introSourceForTier("h264", media), { url: media.src, type: "video/mp4" });

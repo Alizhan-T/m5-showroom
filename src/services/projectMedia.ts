@@ -33,8 +33,8 @@ export interface ProjectCaseMeta {
 
 const LOCAL_COVERS: Record<string, ProjectCaseMeta> = {
   "firewatch-ai": {
-    cover: "/projects/firewatch-ai.jpg",
-    icon: "/projects/icons/firewatch-ai.png",
+    cover: "./projects/firewatch-ai.jpg",
+    icon: "./projects/icons/firewatch-ai.png",
     badge: {
       glyph: "flame",
       background: "linear-gradient(135deg, #111827 0%, #EA580C 100%)",
@@ -51,8 +51,8 @@ const LOCAL_COVERS: Record<string, ProjectCaseMeta> = {
     ],
   },
   kitchenapp: {
-    cover: "/projects/kitchenapp.jpg",
-    icon: "/projects/icons/kitchenapp.png",
+    cover: "./projects/kitchenapp.jpg",
+    icon: "./projects/icons/kitchenapp.png",
     badge: {
       glyph: "utensils",
       background: "linear-gradient(135deg, #291B0E 0%, #EA580C 100%)",
@@ -69,8 +69,8 @@ const LOCAL_COVERS: Record<string, ProjectCaseMeta> = {
     ],
   },
   multiversewiki: {
-    cover: "/projects/multiversewiki.jpg",
-    icon: "/projects/icons/multiversewiki.png",
+    cover: "./projects/multiversewiki.jpg",
+    icon: "./projects/icons/multiversewiki.png",
     badge: {
       glyph: "sparkles",
       background: "linear-gradient(135deg, #061A2B 0%, #10B981 100%)",
@@ -87,8 +87,8 @@ const LOCAL_COVERS: Record<string, ProjectCaseMeta> = {
     ],
   },
   smartcampus: {
-    cover: "/projects/smartcampus.jpg",
-    icon: "/projects/icons/smartcampus.png",
+    cover: "./projects/smartcampus.jpg",
+    icon: "./projects/icons/smartcampus.png",
     badge: {
       glyph: "graduation",
       background: "linear-gradient(135deg, #172554 0%, #3B82F6 100%)",
@@ -105,8 +105,8 @@ const LOCAL_COVERS: Record<string, ProjectCaseMeta> = {
     ],
   },
   weatherapp_aitu: {
-    cover: "/projects/weatherapp_aitu.jpg",
-    icon: "/projects/icons/weatherapp_aitu.png",
+    cover: "./projects/weatherapp_aitu.jpg",
+    icon: "./projects/icons/weatherapp_aitu.png",
     badge: {
       glyph: "cloud",
       background: "linear-gradient(135deg, #0284C7 0%, #1D4ED8 100%)",
@@ -123,7 +123,7 @@ const LOCAL_COVERS: Record<string, ProjectCaseMeta> = {
     ],
   },
   alizhmarket: {
-    cover: "/projects/alizhmarket.jpg",
+    cover: "./projects/alizhmarket.jpg",
     badge: {
       glyph: "bag",
       background: "linear-gradient(135deg, #065F46 0%, #10B981 100%)",
@@ -140,7 +140,7 @@ const LOCAL_COVERS: Record<string, ProjectCaseMeta> = {
     ],
   },
   "city-dashboard": {
-    cover: "/projects/city-dashboard.jpg",
+    cover: "./projects/city-dashboard.jpg",
     badge: {
       glyph: "globe",
       background: "linear-gradient(135deg, #1E3A8A 0%, #0EA5E9 100%)",

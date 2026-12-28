@@ -3,7 +3,7 @@
  * The GLB model lives in public/models/m5_f90.glb (Meshopt + WebP compressed).
  * If WebGL is unavailable or Data Saver is enabled, the site falls back to the lightweight video intro.
  */
-export const MODEL_URL = "/models/m5_f90.glb";
+export const MODEL_URL = "./models/m5_f90.glb";
 
 /** Real-world car length in meters — model is scaled to match */
 export const CAR_LENGTH_M = 4.97;

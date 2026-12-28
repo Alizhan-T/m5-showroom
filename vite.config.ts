@@ -17,6 +17,7 @@ function showroomEntry(): Plugin {
 }
 
 export default defineConfig({
+  base: "./",
   plugins: [showroomEntry(), react(), tailwindcss()],
   server: { host: "0.0.0.0", port: 3000, allowedHosts: true },
   build: {

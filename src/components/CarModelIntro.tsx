@@ -523,7 +523,7 @@ export function CarModelIntro({ fading, replayKey, onBeginFade, onFail }: CarMod
 
         const loader = new GLTFLoader();
         loader.setMeshoptDecoder(MeshoptDecoder);
-        const gltf = await loader.parseAsync(buffer, "/models/");
+        const gltf = await loader.parseAsync(buffer, "./models/");
         if (disposed) return;
 
         // Drop degenerate helper geometry
